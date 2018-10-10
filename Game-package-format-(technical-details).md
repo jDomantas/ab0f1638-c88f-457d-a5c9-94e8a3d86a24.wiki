@@ -1,4 +1,12 @@
-Game package is a single zip file (probably with some custom extension) that contains game code and assets.
+Game package is a single zip file (probably with some custom extension) that contains game code and assets. Its folder structure is this:
+
+```
+assets/
+    foo.png
+    bar.png
+    ...
+code.wasm
+```
 
 The core of the game is the code, which will be in a single WebAssembly module. Its exports will correspond to the following rust API (wip):
 
