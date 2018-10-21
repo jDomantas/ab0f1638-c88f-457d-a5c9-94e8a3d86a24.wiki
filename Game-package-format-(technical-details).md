@@ -12,7 +12,7 @@ The core of the game is the code, which will be in a single WebAssembly module. 
 
 ```rust
 #[repr(transparent)]
-struct Handle(i32);
+struct Handle(u32);
 
 fn initial_world() -> Handle;
 fn update_world(world: Handle) -> Handle;
@@ -20,10 +20,10 @@ fn update_player(world: Handle, player_id: Handle, input: Handle) -> Handle;
 fn add_player(world: Handle, player_id: Handle) -> Handle;
 fn remove_player(world: Handle, player_id: Handle) -> Handle;
 fn generate_player_id() -> Handle;
-fn allocate_buffer(size: i32) -> Handle;
+fn allocate_buffer(size: u32) -> Handle;
 fn free_handle(handle: Handle);
-fn buffer_ptr(buffer: Handle) -> i32;
-fn buffer_size(buffer: Handle) -> i32;
+fn buffer_ptr(buffer: Handle) -> u32;
+fn buffer_size(buffer: Handle) -> u32;
 fn deserialize_world(buffer: Handle) -> Handle;
 fn serialize_world(world: Handle) -> Handle;
 fn deserialize_input(buffer: Handle) -> Handle;
