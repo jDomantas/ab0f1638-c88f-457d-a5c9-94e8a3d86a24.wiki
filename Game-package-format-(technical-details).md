@@ -16,10 +16,9 @@ struct Handle(u32);
 
 fn initial_world() -> Handle;
 fn update_world(world: Handle) -> Handle;
-fn update_player(world: Handle, player_id: Handle, input: Handle) -> Handle;
-fn add_player(world: Handle, player_id: Handle) -> Handle;
-fn remove_player(world: Handle, player_id: Handle) -> Handle;
-fn generate_player_id() -> Handle;
+fn update_player(world: Handle, player_id: u32, input: Handle) -> Handle;
+fn add_player(world: Handle, player_id: u32) -> Handle;
+fn remove_player(world: Handle, player_id: u32) -> Handle;
 fn allocate_buffer(size: u32) -> Handle;
 fn free_handle(handle: Handle);
 fn buffer_ptr(buffer: Handle) -> u32;
